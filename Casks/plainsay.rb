@@ -1,6 +1,6 @@
 cask "plainsay" do
-  version "0.2.40"
-  sha256 "9386b8f731cb4d9b95c86a693e0a0b6582cec7b99a690ca35f2af3f656e89ec6"
+  version "0.2.41"
+  sha256 "d51d101980e8abdaba48a5427a92faa38c2d330651c3e062120d6af4f129b980"
 
   url "https://github.com/conrader/plainsay/releases/download/v#{version}/Plainsay-#{version}.dmg"
   name "Plainsay"
